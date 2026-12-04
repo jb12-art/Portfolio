@@ -102,16 +102,50 @@
 
 /* Awning */
 .awning {
-  height: 13%;
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  height: 20%;
 
-  background: repeating-linear-gradient(
-    90deg,
-    #555 0px,
-    #555 12px,
-    #888 12px,
-    #888 24px
-  );
-  border: 2px solid #222;
+  /* Left and right borders */
+  /* border-left: 2px solid #111;
+  border-right: 2px solid #111; */
+  border-left: 3px solid #111;
+  border-right: 3px solid #111;
+
+  box-shadow: none;
+  z-index: 1;
+}
+
+/* Individual fabric stripes */
+.awning-stripe {
+  position: relative;
+  flex: 1;
+  height: 100%;
+
+  /* Rounded bottom fabric flaps */
+  border-radius: 0 0 50% 50%;
+
+  /* Small shadow under each flap */
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Closed store stripes */
+.store.closed .awning-stripe:nth-child(odd) {
+  background: #181818;
+}
+/* Closed store stripes */
+.store.closed .awning-stripe:nth-child(even) {
+  background: #292929;
+}
+
+/* Open store stripes */
+.store.open .awning-stripe:nth-child(odd) {
+  background: linear-gradient(90deg, #5bfbe4, #5b6cfb);
+}
+/* Open store stripes */
+.store.open .awning-stripe:nth-child(even) {
+  background: linear-gradient(90deg, #da89ff, #ffc2d9);
 }
 
 /* Store front */
@@ -120,6 +154,7 @@
   position: relative;
   background-color: #333;
   border: 2px solid #111;
+  border-top: none;
 }
 
 /* Shop sign */
@@ -167,16 +202,6 @@
   background-color: #222;
 }
 
-.store.closed .awning {
-  background: repeating-linear-gradient(
-    90deg,
-    #181818 0px,
-    #181818 12px,
-    #292929 12px,
-    #292929 24px
-  );
-}
-
 .store.closed .store-front {
   background-color: #222;
 }
@@ -195,13 +220,14 @@
 }
 
 .store.open .awning {
-  background: repeating-linear-gradient(
-    90deg,
-    #5bfbe4 0px,
-    #5b6cfb 12px,
-    #da89ff 12px,
-    #ffc2d9 24px
-  );
+  background: #0d0211;
+
+  /* more depth/shiny */
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.5),
+    0 0 12px rgba(91, 251, 228, 0.25);
+
+  /* box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2); */
 }
 
 .store.open .store-front {
