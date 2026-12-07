@@ -43,6 +43,12 @@ export function initGame(canvas) {
       rows: ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'],
 
       labels: {
+        settings: 'Game Settings',
+        chooseLanguage: 'Choose Language',
+        chooseGenre: 'Choose Genre',
+        start: 'Start Game',
+        restartButton: 'Play Again',
+
         strikes: 'Strikes',
         guessed: 'Letters guessed',
         instruction: 'Choose a letter to play',
@@ -66,6 +72,12 @@ export function initGame(canvas) {
       rows: ['QWERTYUIOPÅ', 'ASDFGHJKLØÆ', 'ZXCVBNM'],
 
       labels: {
+        settings: 'Spillinnstillinger',
+        chooseLanguage: 'Velg språk',
+        chooseGenre: 'Velg sjanger',
+        start: 'Start spillet',
+        restartButton: 'Spill igjen',
+
         strikes: 'Feil',
         guessed: 'Gjettede bokstaver',
         instruction: 'Velg en bokstav',
@@ -89,6 +101,12 @@ export function initGame(canvas) {
       rows: ['QWERTYUIOP', 'ASDFGHJKLÖÄ', 'ZXCVBNM'],
 
       labels: {
+        settings: 'Peliasetukset',
+        chooseLanguage: 'Valitse kieli',
+        chooseGenre: 'Valitse kategoria',
+        start: 'Aloita peli',
+        restartButton: 'Pelaa uudelleen',
+
         strikes: 'Virheet',
         guessed: 'Arvatut kirjaimet',
         instruction: 'Valitse kirjain',
@@ -112,13 +130,41 @@ export function initGame(canvas) {
   // Update genre names
   function updateGenreOptions() {
     const genres = languages[selectedLanguage].genres;
+
+    // Remember the currently selected genre
+    const currentGenre = genreSelect.value;
+
+    // Clear the old options
     genreSelect.innerHTML = '';
+
+    // Add the translated genre options
     Object.keys(genres).forEach((genre) => {
       const option = document.createElement('option');
+
       option.value = genre;
       option.textContent = genres[genre];
+
       genreSelect.appendChild(option);
     });
+
+    // Keep the same genre selected
+    genreSelect.value = currentGenre;
+  }
+
+  // Update/Change all visible text when the language changes
+  function updateLanguageText() {
+    const labels = languages[selectedLanguage].labels;
+
+    document.getElementById('settingsTitle').textContent = labels.settings;
+
+    document.getElementById('languageLabel').textContent =
+      labels.chooseLanguage;
+
+    document.getElementById('genreLabel').textContent = labels.chooseGenre;
+
+    startButton.textContent = labels.start;
+
+    restartButton.textContent = labels.restartButton;
   }
 
   // Select language
@@ -126,6 +172,7 @@ export function initGame(canvas) {
     selectedLanguage = languageSelect.value;
 
     updateGenreOptions();
+    updateLanguageText();
   });
 
   // Select a new word and data structure
@@ -306,5 +353,7 @@ export function initGame(canvas) {
 
   // Initial setup
   selectedLanguage = languageSelect.value;
+
   updateGenreOptions();
+  updateLanguageText();
 }
