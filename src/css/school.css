@@ -143,4 +143,11 @@ figcaption {
   .school-img-container {
     aspect-ratio: 16/9;
   }
+
+  .school-link-container {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
 }
