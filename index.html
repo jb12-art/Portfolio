@@ -28,14 +28,17 @@
       href="./src/image/favicon/android-chrome-192x192.png"
     />
 
-    <!-- CSS -->
+    <!-- Global CSS -->
     <link rel="stylesheet" href="styles.css" />
 
-    <!-- Logo styling -->
+    <!-- Logo CSS -->
     <link rel="stylesheet" href="src/css/header.css" />
 
-    <!-- Navigation styling -->
+    <!-- Navigation CSS -->
     <link rel="stylesheet" href="src/css/navigation.css" />
+
+    <!-- Homepage CSS -->
+    <link rel="stylesheet" href="src/css/index.css" />
 
     <!-- Logo/ header JavaScript -->
     <script src="src/js/header.js" defer></script>
@@ -46,7 +49,7 @@
     <!-- Footer JavaScript -->
     <script src="src/js/footer.js" defer></script>
 
-    <title>Portfolio</title>
+    <title>Portfolio | Home</title>
   </head>
 
   <body>
@@ -57,25 +60,61 @@
     <nav class="nav"></nav>
 
     <!-- Main content -->
-    <main>
-      <h1 class="h1-index">Front-end Developer</h1>
+    <main class="home">
+      <div class="home-container">
+        <!-- Introduction -->
+        <section class="home-intro">
+          <h1 class="home-title">I'm Jørgen</h1>
 
-      <!-- school -->
-      <section>
-        <!-- <p>School projects</p> -->
-        <div></div>
-      </section>
+          <h2 class="home-subtitle">A trainee Front-end Developer</h2>
 
-      <!-- games -->
-      <section>
-        <h2 class="h2-gametitle-section">Game projects</h2>
+          <p class="home-description">
+            I build websites and having fun learning to make browser games, core
+            stack I have used HTML, CSS, JavaScript, Typescript, React, ESLint.
+            I like Typescript + React, it feels smoother than JavaScript.
+          </p>
 
-        <div>
-          <!-- pass the game name in the URL -->
-          <a href="game.html?games=gallow" class="game-card">Play Gallow</a>
-          <img />
+          <a href="about.html" class="home-about-link">More about me</a>
+        </section>
+
+        <!-- Featured projects container -->
+        <h2 class="home-featured-projects-title">Featured Projects</h2>
+        <div class="home-featured-projects-container">
+          <!-- Featured projects -->
+          <section class="home-section">
+            <div class="home-projects">
+              <!-- Gallow game -->
+              <div class="project-card">
+                <h3>Gallow game</h3>
+
+                <p>
+                  An interactive browser game built with HTML, CSS and
+                  JavaScript
+                </p>
+
+                <!-- pass the game name in the URL -->
+                <a href="game.html?games=gallow">Play Gallow</a>
+                <!-- take a screenshot of the game -->
+                <img />
+              </div>
+            </div>
+          </section>
+
+          <!-- School projects -->
+          <section class="home-section">
+            <div class="home-projects">
+              <!-- School projects -->
+              <div class="project-card">
+                <h3>School</h3>
+
+                <p>Explore the projects I created during my studies</p>
+
+                <a href="school.html">School</a>
+              </div>
+            </div>
+          </section>
         </div>
-      </section>
+      </div>
     </main>
 
     <footer class="footer"></footer>
