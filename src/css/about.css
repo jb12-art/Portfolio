@@ -1,25 +1,71 @@
 /* src/css/about.css */
 
-.h1-about {
-  font-size: 28px;
+/* Main About page */
+.about {
+  text-align: start;
 }
 
-.h2-about {
-  font-size: 20px;
+/* About content container */
+.about-container {
+  margin: 0 auto;
+  max-width: 800px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
-.h3-about {
-  font-size: 18px;
+/* Introduction */
+.about-intro {
+  text-align: start;
+  padding: 25px;
 }
 
-.p {
-  font-size: 16px;
+.about-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
 }
 
-.h1-about,
-.h2-about,
-.h3-about,
-.p-about {
-  color: white;
-  margin-bottom: 10px;
+.about-description {
+  color: var(--color-text);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Content section */
+.about-section {
+  padding: 25px;
+  /* background-color: var(--color-card); */
+  /* border-radius: 8px; */
+}
+
+/* Section headings */
+.about-section-title {
+  color: #00cfff;
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+}
+
+/* Individual content items */
+.about-item {
+  margin-bottom: 20px;
+}
+
+/* Item headings */
+.about-item-title {
+  color: var(--color-green);
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+/* Item descriptions */
+.about-item-text {
+  color: var(--color-text);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Remove extra space after last item */
+.about-item:last-child {
+  margin-bottom: 0;
 }
