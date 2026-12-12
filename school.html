@@ -5,7 +5,254 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- desktop browser favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="./src/image/favicon/favicon-32x32.png"
+    />
+    <!-- Apple browser favicon -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./src/image/favicon/apple-touch-icon.png"
+    />
+    <!-- Android browser favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="./src/image/favicon/android-chrome-192x192.png"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Logo styling -->
+    <link rel="stylesheet" href="src/css/header.css" />
+
+    <!-- Navigation styling -->
+    <link rel="stylesheet" href="src/css/navigation.css" />
+
+    <!-- About styling -->
+    <link rel="stylesheet" href="src/css/school.css" />
+
+    <!-- Logo JavaScript -->
+    <script src="src/js/header.js" defer></script>
+
+    <!-- Navigation JavaScript -->
+    <script src="src/js/navigation.js" defer></script>
+
+    <!-- Footer JavaScript -->
+    <script src="src/js/footer.js" defer></script>
+
     <title>School</title>
   </head>
-  <body></body>
+
+  <body>
+    <!-- Shared logo -->
+    <header class="header"></header>
+
+    <!-- Shared navigation -->
+    <nav class="nav"></nav>
+
+    <!-- Main content -->
+    <main class="school">
+      <div class="school-container">
+        <!-- Introduction -->
+        <section class="school-intro">
+          <h1 class="school-title">My school projects</h1>
+
+          <p class="school-description">
+            After graduating, I cleaned up the code on my projects and gave a
+            few of them a light design refresh to match what I originally
+            envisioned. I avoided a total overhaul so the collection still show
+            my progression of my skills over time.
+          </p>
+        </section>
+
+        <!-- section Year 2 -->
+        <section class="school-section-container">
+          <h2 class="school-subtitle">Year 2</h2>
+          <div class="school-project-grid-2">
+            <!-- year 2 projects go here -->
+          </div>
+        </section>
+
+        <!-- section Year 1 -->
+        <section class="school-section-container">
+          <h2 class="school-subtitle">Year 1</h2>
+          <!-- these are copies to get the grid styling right -->
+          <!-- Project Nr.1 -->
+          <!-- PM-project / HTML & CSS -->
+          <div class="school-project-grid-1">
+            <article class="school-project-card">
+              <figure class="school-img-container">
+                <img
+                  class="school-img-size"
+                  src="src/image/school/testimg.jpg"
+                  alt="screenshot of HTML & CSS PM-project website"
+                />
+
+                <figcaption>screenshot of</figcaption>
+              </figure>
+
+              <div class="school-text-container">
+                <h3 class="school-item-title">Nr.4</h3>
+
+                <p>Learning about</p>
+
+                <!-- <a
+                  class="school-github-link"
+                  href="https://jb12-art.github.io/PM-Project/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live website</a
+                > -->
+
+                <!-- <a
+                  class="school-github-link"
+                  href="https://github.com/jb12-art/PM-Project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Readme</a
+                > -->
+              </div>
+            </article>
+
+            <!-- these are copies to get the grid styling right -->
+            <!-- Project Nr.1 -->
+            <!-- PM-project / HTML & CSS -->
+            <article class="school-project-card">
+              <figure class="school-img-container">
+                <img
+                  class="school-img-size"
+                  src="src/image/school/testimg.jpg"
+                  alt="screenshot of HTML & CSS PM-project website"
+                />
+
+                <figcaption>screenshot of</figcaption>
+              </figure>
+
+              <div class="school-text-container">
+                <h3 class="school-item-title">Nr.3</h3>
+
+                <p>Learning about</p>
+
+                <!-- <a
+                  class="school-github-link"
+                  href="https://jb12-art.github.io/PM-Project/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live website</a
+                > -->
+
+                <!-- <a
+                  class="school-github-link"
+                  href="https://github.com/jb12-art/PM-Project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Readme</a
+                > -->
+              </div>
+            </article>
+
+            <!-- work on this one -->
+            <!-- Project Nr.2 -->
+            <!-- JavaScript 1 / RainyDays v2 -->
+            <article class="school-project-card">
+              <figure class="school-img-container">
+                <img
+                  class="school-img-size"
+                  src="src/image/school/testimg.jpg"
+                  alt="screenshot of JavaScript 1"
+                />
+
+                <figcaption>Screenshot of JavaScript 1</figcaption>
+              </figure>
+
+              <div class="school-text-container">
+                <h3 class="school-item-title">Nr.2 JavaScript 1</h3>
+
+                <p>Learning about HTML, CSS & JavaScript</p>
+
+                <p>RainyDays e-commerce</p>
+
+                <!-- <a
+                  class="school-github-link"
+                  href="https://jb12-art.github.io/PM-Project/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live website</a
+                > -->
+
+                <!-- <a
+                  class="school-github-link"
+                  href="https://github.com/jb12-art/PM-Project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Readme</a
+                > -->
+              </div>
+
+              <!-- text about the project -->
+              <!-- open in a overlay, popup -->
+              <div>
+                <p class="school-item-text"></p>
+              </div>
+            </article>
+
+            <!-- Project Nr.1 -->
+            <!-- PM-project / HTML & CSS -->
+            <article class="school-project-card">
+              <figure class="school-img-container">
+                <img
+                  class="school-img-size"
+                  src="src/image/school/yearOne/pm-project.jpg"
+                  alt="screenshot of HTML & CSS PM-project website"
+                />
+
+                <figcaption>Screenshot of PM-project</figcaption>
+              </figure>
+
+              <div class="school-text-container">
+                <h3 class="school-item-title">Nr.1 HTML & CSS</h3>
+
+                <p>Learning about HTML & CSS</p>
+
+                <p>Public museum</p>
+
+                <div class="school-link-container">
+                  <a
+                    class="school-github-link"
+                    href="https://jb12-art.github.io/PM-Project/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live website</a
+                  >
+
+                  <a
+                    class="school-github-link"
+                    href="https://github.com/jb12-art/PM-Project"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub Readme</a
+                  >
+                </div>
+
+                <!-- text about the project -->
+                <!-- open in a overlay, popup -->
+                <div>
+                  <p class="school-item-text"></p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer"></footer>
+  </body>
 </html>
