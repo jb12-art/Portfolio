@@ -9,9 +9,11 @@ const navigation = document.querySelector('.nav');
 navigation.innerHTML = `
   <a href="index.html">Home</a>
 
-  <a href="about.html">About</a>
-
   <a href="game.html?games=gallow">Games</a>
+
+  <a href="school.html">School</a>
+
+  <a href="about.html">About Me</a>
 `;
 
 // Find the current page
