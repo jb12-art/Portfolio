@@ -66,11 +66,14 @@
 .school-project-card {
   width: 100%;
   border: 1px solid white;
+  display: flex;
+  flex-direction: column;
 }
 
 /* Project image */
 .school-img-container {
   margin: 0;
+  margin-bottom: 10px;
   width: 100%;
   aspect-ratio: 1 / 1;
 }
@@ -94,10 +97,20 @@ figcaption {
 /* Project text */
 .school-text-container {
   margin-top: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  height: 200px;
 }
 
 .school-item-title {
   font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.school-text-container p {
+  margin-bottom: 15px;
 }
 
 .school-item-text {
@@ -105,7 +118,11 @@ figcaption {
 }
 
 .school-link-container {
-  margin-top: 40px;
+  margin: 40px 10px 10px;
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }
 
 /* Github links */
@@ -145,7 +162,8 @@ figcaption {
   }
 
   .school-link-container {
-    margin-top: 40px;
+    margin-top: auto;
+    padding-top: 20px;
     display: flex;
     flex-direction: column;
     gap: 10px;
