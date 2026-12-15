@@ -111,6 +111,7 @@ figcaption {
 
 .school-text-container p {
   margin-bottom: 15px;
+  line-height: 1.6;
 }
 
 .school-item-text {
@@ -167,5 +168,21 @@ figcaption {
     display: flex;
     flex-direction: column;
     gap: 10px;
+  }
+
+  .school-item-title {
+    margin-bottom: 10px;
+  }
+
+  .school-text-container {
+    padding: 10px;
+    height: auto;
+    gap: 10px;
+  }
+
+  .school-text-container p {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    line-height: 1.6;
   }
 }
