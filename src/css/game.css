@@ -21,6 +21,13 @@
   text-align: center;
 }
 
+/* remove later....... */
+img {
+  width: 100%;
+  max-width: 80px;
+  border-radius: 10px;
+}
+
 /* Mobile screen */
 
 @media (max-width: 600px) {

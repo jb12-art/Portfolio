@@ -60,6 +60,7 @@ h1 {
 }
 
 .game-settings label {
+  text-align: center;
   width: 100%;
   color: #fff;
 }
